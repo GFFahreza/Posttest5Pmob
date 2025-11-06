@@ -29,27 +29,27 @@ class MainActivity : AppCompatActivity() {
                     listOf(
                         Post(
                             id = 1,
-                            username = "intan_dwi",
+                            username = "Galih_254",
                             userAvatar = R.drawable.ic_avatar_placeholder,
-                            postImage = R.drawable.ic_image_placeholder,
-                            caption = "Liburu ke partai 🏃",
+                            postImage = R.drawable.sample_post_1,
+                            caption = "Libur ke partai 🏃",
                             timestamp = "2 jam yang lalu",
                             likeCount = 45
                         ),
                         Post(
                             id = 2,
-                            username = "minda_04",
+                            username = "Fajar_254",
                             userAvatar = R.drawable.ic_avatar_placeholder,
-                            postImage = R.drawable.ic_image_placeholder,
+                            postImage = R.drawable.sample_post_2,
                             caption = "Hari yang menyenangkan! 🍽️",
                             timestamp = "5 jam yang lalu",
                             likeCount = 128
                         ),
                         Post(
                             id = 3,
-                            username = "niki_community",
+                            username = "Fahreza_254",
                             userAvatar = R.drawable.ic_avatar_placeholder,
-                            postImage = R.drawable.ic_image_placeholder,
+                            postImage = R.drawable.sample_post_3,
                             caption = "Liburu dulu aja 👋",
                             timestamp = "1 hari yang lalu",
                             likeCount = 89
