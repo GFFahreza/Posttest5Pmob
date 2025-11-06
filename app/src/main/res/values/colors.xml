@@ -1,5 +1,20 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="black">#FF000000</color>
-    <color name="white">#FFFFFFFF</color>
+    <color name="colorPrimary">#2196F3</color>
+    <color name="colorPrimaryDark">#1976D2</color>
+    <color name="colorAccent">#FF4081</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="gray">#808080</color>
+    <color name="light_gray">#F5F5F5</color>
+
+    <!-- Social Media Colors -->
+    <color name="instagram_gradient_start">#833AB4</color>
+    <color name="instagram_gradient_middle">#FD1D1D</color>
+    <color name="instagram_gradient_end">#FCB045</color>
+
+    <color name="like_red">#ED4956</color>
+    <color name="text_dark">#262626</color>
+    <color name="text_gray">#8E8E8E</color>
 </resources>

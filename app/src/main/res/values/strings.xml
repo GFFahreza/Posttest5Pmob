@@ -1,3 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">baseProj5</string>
+    <string name="app_name">Social Media App</string>
+
+    <!-- Main Activity -->
+    <string name="add_post">Add Post</string>
+    <string name="post_image">Post Image</string>
+    <string name="menu">Menu</string>
+    <string name="like">Like</string>
+    <string name="comment">Comment</string>
+    <string name="share">Share</string>
+
+    <!-- Detail Activity -->
+    <string name="add_post_title">Tambah Post Baru</string>
+    <string name="back">Back</string>
+    <string name="username">Username</string>
+    <string name="caption">Title caption…</string>
+    <string name="add_image">Tambah Gambar</string>
+    <string name="selected_image">Selected Image</string>
+    <string name="save_post">Simpan</string>
+
+    <!-- Edit Post -->
+    <string name="edit_post">Edit Post</string>
+    <string name="buat_post_baru">Buat Post Baru</string>
+
+    <!-- Messages -->
+    <string name="post_saved">Post saved successfully!</string>
+    <string name="please_select_image">Please select an image</string>
+    <string name="username_required">Username is required</string>
+    <string name="caption_required">Caption is required</string>
 </resources>
